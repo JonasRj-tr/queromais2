@@ -1,0 +1,9 @@
+
+{
+  "name": "QUERO+ Acessórios e Presentes",
+  "description": "Loja de moda, beleza e estilo. Maquiagens, acessórios e roupas com atendimento personalizado via WhatsApp.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
